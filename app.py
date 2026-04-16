@@ -1,8 +1,5 @@
 # -*- coding: utf-8 -*-
-# Time: 2026/4/16 13:56
-# Author: 李寒霜
-# File: app.py
-# Software: PyCharm
+# AI口语陪练项目 - 基于Streamlit和智谱AI
 import streamlit as st
 from openai import OpenAI
 import config
